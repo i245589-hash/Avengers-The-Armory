@@ -193,6 +193,7 @@
 **https://sepolia.etherscan.io/address/0xec0d95dc62f0f32A8660Bf6Acbd5185Ef4325846**
 
 
+
 **GitHub Repository:** https://github.com/i245589-hash/Avengers-The-Armory
 
 
@@ -363,3 +364,22 @@
 
 **This project was developed for educational purposes. It is an unofficial Avengers-inspired fan project and is not affiliated with Marvel or Disney.**
 
+
+## Infinity War battle arena (v2)
+Open the frontend as before and select **Battle Arena**. Five missions, four selectable heroes, movement, automatic aiming when firing, special attacks, enemy projectiles, sound toggle, pause, and browser-local progress are included. Verify equipment using MetaMask on Sepolia to activate combat bonuses. The original contract is unchanged. Scores and achievements are local, not on-chain; no AVC is awarded for combat. Controls: WASD/arrows, Space, E, P; touch buttons also provided. Existing screenshots document the original marketplace; capture new arena screenshots after testing.
+
+## Public hosting
+Upload all files inside `frontend` to the root of the public GitHub repository, then enable Settings > Pages > Deploy from a branch > main > / (root). The game uses original stylized character art and synthesized audio; no official soundtrack is included. Mobile play supports touch buttons; blockchain actions require a compatible wallet on Sepolia.
+
+## Arena upgrade and public hosting
+Version 4 adds shaded character artwork, distinct procedural battlefields, enemy spread attacks, a second-phase Thanos attack pattern and layered synthesized audio. Upload the complete extracted folder contents to the repository root, preserving frontend/ and index.html. Enable GitHub Pages from main / (root). Gameplay is local; blockchain ownership is verified separately. Artwork and audio are original procedural approximations, not official movie assets.
+
+## Gaming Universe (version 5)
+Open `frontend/games.html` from the marketplace Game Centre. Three selectable 2D mini-games: Rise of Ultron (platform jumping and combat), Sky Assault (free-flight drone combat), and Infinity Stone Quest (top-down exploration and six collectible stones). Each has three missions, local best scores, synthesized audio and optional verified equipment bonuses. The earlier arena remains available as a bonus. These are original procedural illustrations, not official Marvel assets. For GitHub Pages upload the complete extracted directory structure to the repository root and enable Pages from main / root. The root index redirects to frontend/index.html. Public deployment is not included in the ZIP itself.
+
+## Version 7
+Three Game Centre campaigns now have five missions each, with locked mission selection, replay, performance stars on victory, and saved local progress. All four games use original procedural percussion, low brass-like layers and victory/defeat cues instead of the previous repeating melody. Enable Sound to hear audio. No official movie audio is included.
+
+
+### Version 9
+Special attacks damage all active enemies, with energy feedback and a visible shockwave in the game centre. Normal attacks have hero-specific layered procedural sound effects. GitHub Pages: upload extracted contents to main root and enable Pages from main / (root).
