@@ -1,12 +1,12 @@
 // Paste your deployed Sepolia contract address here:
-const ADDRESS = "0xec0d95dc62f0f32A8660Bf6Acbd5185Ef4325846";
+import {ADDRESS} from "./config.js";
 const ABI = ["function claimTokens()", "function claimed(address) view returns(bool)", "function balanceOf(address) view returns(uint256)", "function totalSupply() view returns(uint256)", "function transfer(address,uint256) returns(bool)", "function buyEquipment(uint256)", "function getInventory(address) view returns(bool[5])"];
 const items = [
-["Captain America's Shield",100,"Vibranium defense","#79dfff",'<circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="29"/><circle cx="50" cy="50" r="17"/><path d="M50 34L55 45 67 46 58 54 61 66 50 59 39 66 42 54 33 46 45 45Z"/>'],
-["Thor's Hammer",200,"Asgardian power","#b7a1ff",'<rect x="17" y="15" width="66" height="35" rx="4"/><path d="M43 50V88H57V50M25 22V43M75 22V43"/>'],
-["Iron Man's Suit",300,"Stark technology","#ffb86b",'<path d="M25 15H75L86 42 72 85H28L14 42Z M25 42L43 48 40 57 23 51 M75 42L57 48 60 57 77 51 M38 73H62"/>'],
-["Hawkeye's Bow",150,"Precision weaponry","#c49aff",'<path d="M25 10Q90 50 25 90L25 10M10 50H90M80 40L90 50 80 60"/>'],
-["Infinity Gauntlet",500,"Cosmic artifact","#ffda79",'<path d="M30 90V53L17 38 24 29 38 42V12H48V40 52V8H62V40 66V15H76V43 80V25H90V65L74 90Z"/><circle cx="58" cy="60" r="9"/><circle cx="44" cy="47" r="4"/><circle cx="59" cy="47" r="4"/><circle cx="73" cy="47" r="4"/>']
+["Captain America's Shield",100,"Reduces incoming damage","#79dfff",'<circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="29"/><circle cx="50" cy="50" r="17"/><path d="M50 34L55 45 67 46 58 54 61 66 50 59 39 66 42 54 33 46 45 45Z"/>'],
+["Thor's Hammer",200,"Unlocks Mjolnir lightning","#b7a1ff",'<rect x="17" y="15" width="66" height="35" rx="4"/><path d="M43 50V88H57V50M25 22V43M75 22V43"/>'],
+["Iron Man's Suit",300,"Adds 50 starting HP","#ffb86b",'<path d="M25 15H75L86 42 72 85H28L14 42Z M25 42L43 48 40 57 23 51 M75 42L57 48 60 57 77 51 M38 73H62"/>'],
+["Hawkeye's Bow",150,"Stronger normal attacks","#c49aff",'<path d="M25 10Q90 50 25 90L25 10M10 50H90M80 40L90 50 80 60"/>'],
+["Infinity Gauntlet",500,"Unlocks Infinity Surge","#ffda79",'<path d="M30 90V53L17 38 24 29 38 42V12H48V40 52V8H62V40 66V15H76V43 80V25H90V65L74 90Z"/><circle cx="58" cy="60" r="9"/><circle cx="44" cy="47" r="4"/><circle cx="59" cy="47" r="4"/><circle cx="73" cy="47" r="4"/>']
 ];
 const $=id=>document.getElementById(id);
 const status=t=>{ $("status").textContent=t; const n=$("toast"); n.textContent=t; n.classList.add("visible"); clearTimeout(window.toastTimer); window.toastTimer=setTimeout(()=>n.classList.remove("visible"),7000); };
